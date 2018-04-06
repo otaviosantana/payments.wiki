@@ -4,3 +4,15 @@ A API de transações é [http://localhost:8080/api/clients/{clientId}/transacti
 * GET / - retorna todos as transações daquele clientId
 * GET /{transactionId} - retorna a transação do id passado como parâmetro
 * POST  / - cria uma nova transação para o clientId informado
+JSON: 
+`{
+	"buyer": {
+		"name": "Teste Moip",
+		"email": "teste@teste.com.br",
+		"cpf": "28117940850"
+	},
+	"payment": {
+		"amount": 1234.23,
+		"type": "BOLETO"
+	}
+}`
